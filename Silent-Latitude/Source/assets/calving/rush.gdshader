@@ -1,0 +1,77 @@
+shader_type spatial;
+render_mode unshaded,skip_vertex_transform,cull_disabled,depth_draw_never,blend_mix,fog_disabled,shadows_disabled;
+uniform sampler2D froth:filter_linear_mipmap,repeat_enable;
+uniform sampler2D rime:filter_linear_mipmap,repeat_enable;
+uniform highp sampler2D background:hint_depth_texture,filter_nearest,repeat_disable;
+uniform float t=0.;
+varying vec2 map;
+varying float live;
+varying float thinning;
+varying float upper;
+varying vec3 meter;
+void vertex(){
+	vec4 p=INSTANCE_CUSTOM;
+	float begin=4.+20.*p.r;
+	float kick=28.*p.g;
+	float speed=p.b*64.-28.;
+	float seed=p.a;
+	vec3 o=MODEL_MATRIX[3].xyz;
+	vec3 tangent=MODEL_MATRIX[0].xyz;
+	vec3 axis=MODEL_MATRIX[2].xyz;
+	float width=length(tangent);
+	float window=length(axis);
+	float opacity=length(MODEL_MATRIX[1].xyz);
+	axis/=window;
+	tangent/=width;
+	float x=UV.x-.5;
+	float u=UV.y;
+	float noise=textureLod(froth,vec2(3.231*seed+x*.094,.647+seed+u*.034),2.).r;
+	float variation=.946+.147*(noise-.5)+.046*sin(21.561*seed+6.215*x)+.017*cos(11.269*x+seed*8.94);
+	float source=begin+window*(.741*u+.21*u*u)+.021*x+.022*(noise-.5);
+	float vy=speed*variation*(1.-.827*u);
+	float elapsed=t-source;
+	float age=clamp(elapsed,.0,max(.01,.204*vy+.11));
+	float h=age*(vy-4.905*age);
+	float trail=kick*age*(1.-.376*u)/(1.+.067*age);
+	float edge=1.+(.237+.194*seed)*age;
+	float bend=(sin(x*4.85+seed*6.94)*.132+.183*(noise-.5))*min(1.,age*2.);
+	vec3 q=o+axis*(trail+width*bend)+tangent*width*(x*edge+.062*(seed-.5)*age);
+	q.y+=h;
+	meter=q;
+	map=vec2(seed*7.63+x*edge*width*.216+age*.058,seed*2.75-u*.354+h*.071-age*.038);
+	upper=clamp(h/max(1.,vy*vy*.052),.0,1.);
+	float breakup=age/max(.113,.159*vy);
+	live=opacity*.983*smoothstep(.0,.073,elapsed)*(1.-smoothstep(.341,.977,breakup));
+	thinning=.272*breakup+.234*upper;
+	VERTEX=(VIEW_MATRIX*vec4(q,1.)).xyz;
+	NORMAL=vec3(.0,.0,1.);
+}
+void fragment(){
+	vec3 ridges=texture(rime,map*vec2(1.379,.542)).rgb;
+	float base=texture(froth,map*.469+vec2(.018*t,.0)).r;
+	float body=texture(froth,map*vec2(1.317,.831)+vec2(.0,.029*t)).r;
+	float grains=texture(froth,map*4.381).r;
+	float cloud=body*.341+grains*.206+base*.296+ridges.r*.277-ridges.g*.16;
+	float attrition=thinning*.343+.047;
+	float edge=4.*UV.x*(1.-UV.x);
+	float breaks=smoothstep(.163+attrition,.443+attrition,cloud);
+	float fade=smoothstep(.0,.71,edge)*smoothstep(.0,.187,UV.y)*(1.-smoothstep(.719,.996,UV.y));
+	float alpha=breaks*fade*live;
+	if(alpha<.003)discard;
+	float raw=textureLod(background,SCREEN_UV,.0).r;
+	#if CURRENT_RENDERER == RENDERER_COMPATIBILITY
+	raw=raw*2.-1.;
+	#endif
+	vec4 scene=INV_PROJECTION_MATRIX*vec4(.0,.0,raw,1.);
+	float gap=VERTEX.z-scene.z/max(.00001,scene.w);
+	alpha*=smoothstep(.0,.297,gap);
+	vec3 facing=normalize(cross(dFdx(meter),dFdy(meter))+vec3(.0,.001,.0));
+	float scatter=abs(dot(facing,normalize(vec3(.327,.952,.495))));
+	float sun=clamp((cloud-.19)*1.2+upper*.244+scatter*.18,.0,1.);
+	vec3 c=mix(vec3(.014,.043,.086),vec3(.243,.422,.617),sun);
+	c*=.447+.462*ridges.b+.58*grains;
+	c=mix(c,vec3(.034,.067,.116),smoothstep(14.,178.,length(VERTEX))*.458);
+	if(OUTPUT_IS_SRGB)c=.841*pow(max(vec3(.0),c),vec3(.496));
+	ALBEDO=c;
+	ALPHA=clamp(alpha,.0,.973);
+}

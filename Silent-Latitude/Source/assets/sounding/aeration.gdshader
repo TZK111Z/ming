@@ -1,0 +1,72 @@
+shader_type spatial;
+render_mode unshaded, blend_mix, cull_disabled, depth_draw_never, skip_vertex_transform;
+uniform float age;
+uniform vec3 beacon;
+uniform mat4 basin;
+varying vec4 optical;
+varying vec3 light_view;
+
+void vertex(){
+	float t=age-INSTANCE_CUSTOM.w;
+	vec3 v=INSTANCE_CUSTOM.xyz;
+	vec3 center=MODEL_MATRIX[3].xyz;
+	float diameter=COLOR.r*.061;
+	float seed=COLOR.g*42.41;
+	float seconds=COLOR.b*6.;
+	float type=COLOR.a;
+	float motor=step(.63,type);
+	float spray=1.-step(.24,type);
+	float bubble=clamp(diameter/.024,.03,1.);
+	float tail=clamp(t,.0,seconds);
+	float drag=mix(3.87,1.72,motor);
+	vec3 offset=(1.-exp(-drag*tail))*v/drag;
+	float frequency=14.72-5.5*bubble;
+	float stir=tail*frequency+.35*sin(tail*7.3+seed);
+	float roll=1.-exp(-5.7*tail);
+	float rise=mix(.146+.29*sqrt(bubble),.289+.181*bubble,spray);
+	float eddy=tail*(1.-smoothstep(.0,seconds,tail));
+	offset.y+=rise*(tail-roll*.154)*(1.-.76*motor);
+	offset.xz+=vec2(.019+.006*cos(seed),-.021)*tail;
+	offset.xz+=vec2(cos(stir+seed),sin(.753*stir+seed+.3))*(.007+.016*bubble)*roll;
+	offset.xy+=vec2(cos(16.1*tail+seed),sin(16.1*tail+seed))*.157*eddy*motor;
+	vec3 here=center+transpose(mat3(basin))*offset;
+	vec3 local=(basin*vec4(here,1.)).xyz;
+	vec3 view=(VIEW_MATRIX*vec4(here,1.)).xyz;
+	float visible=smoothstep(.0,.11,t)*(1.-smoothstep(.72,1.,t/seconds));
+	visible*=1.-smoothstep(7.917,7.999,local.y);
+	visible*=smoothstep(.114,.339,-view.z)*(1.-smoothstep(8.3,13.74,-view.z));
+	vec2 radii=vec2(1.,1.-.241*bubble);
+	radii.y+=.09*cos(frequency*tail*1.43+seed)*bubble;
+	radii.x+=.066*sin(tail*8.844+seed);
+	vec2 shift=VERTEX.xy*diameter*radii*sqrt(max(.0,visible));
+	float bank=.287*sin(seed+tail*7.221);
+	VERTEX=view+vec3(mat2(vec2(cos(bank),sin(bank)),vec2(-sin(bank),cos(bank)))*shift,.0);
+	float wake=motor*clamp((length(v)-.5)*.273,.23,1.);
+	float b=.13+.67*exp(-length(local-beacon)*2.5);
+	optical=vec4(visible*(.647+.417*bubble),b,bubble,wake);
+	light_view=normalize(mat3(VIEW_MATRIX)*normalize(vec3(-.34,1.,-.46)));
+}
+void fragment(){
+	vec2 d=UV*2.-1.;
+	d.y=-d.y;
+	float q=dot(d,d);
+	if(q>=1.)discard;
+	float c=sqrt(max(.0,1.-q));
+	vec3 n=vec3(d,c);
+	float soft=clamp(fwidth(q)*.84,.014,.59);
+	float silhouette=1.-smoothstep(1.-soft,1.,q);
+	// Water / air interface. The critical annulus lies at r/R = 1/1.333.
+	float caustic=exp(-abs(sqrt(q)-.74998)*15.4);
+	float fresnel=1.-smoothstep(.17,.71,c);
+	float halo=pow(max(.0,n.y),2.3);
+	float glint=pow(max(.0,dot(n,normalize(light_view+vec3(.0,.0,1.)))),24.);
+	float glint2=pow(max(.0,dot(n,normalize(vec3(.461,-.448,.425)))),18.);
+	float bands=caustic*(.171+halo*.51)+glint*1.43+glint2*.42+fresnel*(.031+halo*.17);
+	vec3 dye=mix(vec3(.486,.731,.8),vec3(.864,.941,1.),optical.y);
+	float shade=smoothstep(.431,.764,q)*(1.-smoothstep(.835,.984,q));
+	dye*=.092+bands*2.051;
+	dye=mix(dye,vec3(.019,.057,.084),shade*(1.-halo)*.37);
+	dye+=vec3(.21,.431,.563)*optical.w;
+	ALBEDO=OUTPUT_IS_SRGB?pow(max(.0*dye,dye),vec3(.58)):dye;
+	ALPHA=clamp(optical.x*silhouette*(.349+.949*fresnel+.32*shade+.867*caustic+1.03*glint+.32*optical.w),0.,.938);
+}

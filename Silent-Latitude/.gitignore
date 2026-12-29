@@ -1,0 +1,36 @@
+# Godot regenerates its cache. Keep *.import and *.uid with their sources.
+.godot/
+export_credentials.cfg
+*.translation
+*.tmp
+*.log
+*.bak
+*.sav
+*.sav.*
+
+# Export targets and local editor sessions
+/build/
+/Studio/
+/Shots/
+Save/
+Photos/
+展厅记录/
+展厅照片/
+*.pck
+*.exe
+*.zip
+*.blend
+*.blend[0-9]*
+
+# Local machine data
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+*.pem
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+desktop.ini
