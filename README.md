@@ -20,7 +20,7 @@
 
 角色形象设计 [ZipZipPipe](https://space.bilibili.com/4168597) · [原作者《龙娘三视图》](https://www.bilibili.com/opus/1238613841710940181)　/　角色建模、衣装适配与 Mod 制作 TZK111Z
 
-[原创内容与技术分享](Nightreign-Dragon/) · [巨镰建模](Nightreign-Dragon/Silvermoon/) · [V1.0 下载与说明](https://github.com/TZK111Z/ming/releases/tag/nightreign-dragon-v1.0.0)
+**[安装与使用教程](Nightreign-Dragon/INSTALL.md)** · [玩家离线安装版 ZIP](https://github.com/TZK111Z/ming/releases/download/nightreign-dragon-v1.0.0/Nightreign-Dragon-Player-v1.0-Windows-Offline.zip) · [原创内容与技术分享版 ZIP](https://github.com/TZK111Z/ming/releases/download/nightreign-dragon-v1.0.0/Nightreign-Dragon-Share-v1.0.zip) · [巨镰建模](Nightreign-Dragon/Silvermoon/) · [V1.0 下载与说明](https://github.com/TZK111Z/ming/releases/tag/nightreign-dragon-v1.0.0)
 
 ## 许可
 

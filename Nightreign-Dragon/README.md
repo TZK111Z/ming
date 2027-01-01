@@ -2,6 +2,8 @@
 
 **《黑夜君临》独立角色 Mod　/　原创内容与技术分享版　/　V1.0**
 
+**[安装与使用教程](INSTALL.md)** · [玩家离线安装版 ZIP](https://github.com/TZK111Z/ming/releases/download/nightreign-dragon-v1.0.0/Nightreign-Dragon-Player-v1.0-Windows-Offline.zip) · [原创内容与技术分享版 ZIP](https://github.com/TZK111Z/ming/releases/download/nightreign-dragon-v1.0.0/Nightreign-Dragon-Share-v1.0.zip)
+
 角色形象设计 [ZipZipPipe](https://space.bilibili.com/4168597) · [原作者《龙娘三视图》](https://www.bilibili.com/opus/1238613841710940181)　/　角色建模、衣装适配与 Mod 制作 TZK111Z
 
 ![月白衣装与失声的钟](Gallery/cover.png)
@@ -10,7 +12,7 @@
 
 她把一枚逆鳞系进失声的钟里。第三声落下时，雪道上亮起了灯。守钟人却没回来。如今，她用长镰的柄叩地，听雨里有没有人回答。
 
-**完整解压后，双击 [index.html](index.html)。** 可以换衣装、旋转白龙弦月、试两种觉醒的触发顺序，或读四章《失声的钟》。图鉴在本地浏览器运行，不用安装游戏、启动服务或登录账号。网页托管平台上的 HTML 源码预览不会运行交互功能。
+**分享版完整解压后，双击 [index.html](index.html)。** 可以换衣装、旋转白龙弦月、试两种觉醒的触发顺序，或读四章《失声的钟》。图鉴在本地浏览器运行，不用安装游戏、启动服务或登录账号。网页托管平台上的 HTML 源码预览不会运行交互功能。
 
 ## 从哪里开始
 

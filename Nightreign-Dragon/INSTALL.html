@@ -1,0 +1,36 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>啥子龙 V1.0 · 安装与使用</title><style>*{box-sizing:border-box}body{background:#101623;color:#dfe3eb;max-width:980px;padding:24px 5% 80px;margin:auto;font:16px/1.9 "Microsoft YaHei",sans-serif;overflow-wrap:anywhere}h1,h2,h3{font-family:"SimSun",serif;font-weight:500;color:#f5f1ec;line-height:1.4}h1{font-size:clamp(30px,4vw,50px);padding:22px 0;border-block:1px solid #ffffff29}h2{margin-top:44px}a{color:#ebcf9c;text-underline-offset:5px}blockquote{padding:0 20px;border-left:2px solid #dfc69f;color:#e9ce9d;margin-left:0}img{display:block;max-width:100%;max-height:75vh;margin:20px auto}table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #ffffff25}th{color:#e5c693;background:#1f283a}code{color:#d2c6ed}pre{overflow:auto;padding:14px;background:#192336}nav{display:flex;justify-content:space-between;font-size:14px;gap:18px}small{color:#bbbfd1;letter-spacing:2px} @media(max-width:640px){table{display:block;overflow:auto}td,th{font-size:14px;padding:7px;min-width:85px}body{font-size:15px}}</style></head><body><nav><a href="index.html">← 返回图鉴</a><small>啥子龙　 /　 TZK111Z</small></nav><main><h1>啥子龙 V1.0 · 安装与使用</h1>
+<p><strong>想进游戏玩，下载玩家版就够了。</strong> 想看衣装、读故事或学建模，选分享版。两个包可以单独使用。</p>
+<table>
+<thead>
+<tr>
+<th>下载</th>
+<th>解压后从哪里开始</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://github.com/TZK111Z/ming/releases/download/nightreign-dragon-v1.0.0/Nightreign-Dragon-Player-v1.0-Windows-Offline.zip">玩家离线安装版（765 MiB）</a></td>
+<td>打开 <code>Dragon-V1.0</code> 文件夹，按下面的步骤操作</td>
+</tr>
+<tr>
+<td><a href="https://github.com/TZK111Z/ming/releases/download/nightreign-dragon-v1.0.0/Nightreign-Dragon-Share-v1.0.zip">原创内容与技术分享版（115 MiB）</a></td>
+<td>打开 <code>Nightreign-Dragon</code> 文件夹，双击 <code>index.html</code>。浏览图鉴无需安装游戏</td>
+</tr>
+</tbody></table>
+<h2>第一次玩</h2>
+<ol>
+<li><strong>准备环境。</strong> 需要 Windows、兼容的 Steam 版《艾尔登法环 黑夜君临》和 <a href="https://learn.microsoft.com/zh-cn/powershell/scripting/install/installing-powershell-on-windows">PowerShell 7（微软安装指南）</a>。先从 Steam 运行一次原版，确认能进入游戏后完全退出。</li>
+<li><strong>解压并备份。</strong> 将玩家版完整解压到新目录，例如 <code>D:\Mods\Dragon-V1.0</code>。不要在 ZIP 内运行，也不要合并旧版或覆盖游戏目录。启动前按包内 <code>00-安装与回退.html</code> 第 04 节备份存档与登记文件。旧版 R12H3 的进度可能会沿用。</li>
+<li><strong>检查文件。</strong> 双击 <code>Check-Dragon.cmd</code>，看到 <code>Dragon V1.0 PASS</code> 再继续。这一步只检查文件和配置，不启动游戏。游戏版本不同仍可能影响兼容性。</li>
+<li><strong>进入游戏。</strong> 双击 <code>Start-Dragon.cmd</code>，保留命令窗口。进入圆桌后选择「啥子龙」，无需按 F8。<strong>仅限单人离线，请勿联机。</strong></li>
+</ol>
+<h2>换装、觉醒与退出</h2>
+<ul>
+<li><strong>切换觉醒</strong>　发动觉醒前，单持白龙弦月可进入紫爪形态，双持可进入巨镰形态。技能与遗物效果见包内 <code>使用指南.html</code>。</li>
+<li><strong>换装或读故事</strong>　用 <code>Options-Wardrobe.cmd</code> 选择六套衣装之一，也可勾选《失声的钟》。进入圆桌后，从出击点走向遗物仪式，留意第二把椅背。此入口不附加战吼。</li>
+<li><strong>关闭附加战吼</strong>　用 <code>Options-NoRoar.cmd</code> 启动，只保留原生声音。</li>
+<li><strong>切换入口或回到原版</strong>　一次只开一个入口。正常退出游戏，等命令窗口完成登记、相关程序全部关闭后，再换入口或从 Steam 启动原版。不要把离线档改名成原版档。</li>
+</ul>
+<h2>启动失败怎么办</h2>
+<p>检查失败时，保留报错，把原 ZIP 重新解压到空目录再检查。如果提示账号、存档或登记冲突，先停下并保留现有文件，按包内安装手册第 05 节排查。不要删除存档或跳过校验。</p>
+<p><a href="read.html">返回龙娘项目</a> · <a href="https://github.com/TZK111Z/ming/releases/tag/nightreign-dragon-v1.0.0">V1.0 发行页</a> · <a href="Notices/read.html">许可与署名</a></p>
+</main></body></html>
