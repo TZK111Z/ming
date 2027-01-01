@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>雪山守钟人 · 啥子龙 | 黑夜君临龙娘 Mod</title>
+<link rel="stylesheet" href="Studio/guide.css"></head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#atelier" aria-label="返回衣装图鉴"><svg viewBox="0 0 46 50" aria-hidden="true"><path d="M23 1l4 6-4 5-4-5zM21 11C4 16 17 29 5 35h36C29 29 42 16 25 11M3 39h40m-24 3q4 11 8 0M23 16v14m-4-5 4 5 4-5M8 8q0 8-7 8 7 0 7 8 0-8 7-8-7 0-7-8"/></svg><span>雪山守钟人<small>NIGHTREIGN　/　XI</small></span></a>
+<nav aria-label="图鉴目录"><a href="#atelier">衣装</a><a href="#silver">白龙弦月</a><a href="#battle">战斗手记</a><a href="#bell">失声的钟</a><a href="#making">制作笔记</a></nav>
+<span class="edition">TZK111Z <i>✧</i> V1.0</span></div></header>
+<main>
+<section id="atelier" class="hero">
+<div class="wrap stage">
+<div class="intro"><div class="label"><b></b> 黑夜君临　 /　 独立角色 MOD</div>
+<h1>啥子龙</h1><div class="roman">S H A Z I　 L O N G</div>
+<p class="verse">「这一次，换我去接他。」</p>
+<p class="bio">雪山的钟声曾为迷途的旅人指路。钟哑了，她便提灯下山。如今夜雨落在镰刃上，她偶尔会停下来，听一听远处有没有回音。</p>
+</div>
+<div class="portrait"><div class="orbit"></div><a href="Gallery/ivory-front.png" id="large" target="_blank" rel="noopener" title="打开原图"><img id="model" src="Gallery/ivory-front.png" alt="月白 · 正面"></a>
+<div class="views controls" aria-label="衣装视角"></div></div>
+<div class="dyes"><div class="ward-info" aria-live="polite"><h2 id="dye">月白</h2><span id="thread"></span></div>
+<div id="swatches" aria-label="切换衣装"></div><p id="memory"></p></div>
+</div></section>
+<section id="silver" class="chapter wrap">
+<div class="sectionhead"><span>01</span><div><small>SILVERMOON　 /　 WEAPON DESIGN</small><h2>白龙弦月</h2></div></div>
+<div class="forge"><div class="media"><video controls preload="none" muted playsinline src="Silvermoon/预览/09-白龙弦月-环绕.mp4" poster="Silvermoon/预览/01-全貌.png" aria-label="白龙弦月八秒环绕展示"></video></div>
+<div class="details"><h3>从一弯月，到三颗紫晶</h3>
+<p>刀背由一圈圈白色骨环围住，花冠下的紫晶从龙心向弧尖依次亮起。点选层数，观察镰刃上三段材质的变化。</p>
+<div class="crystal"><img loading="lazy" id="shine" src="Silvermoon/预览/逆鳞/Layer-0.png" alt="零层逆鳞"></div>
+<div class="controls" id="layers" aria-label="逆鳞层数"></div>
+<p class="minor">两种可编辑场景，四档静态模型。轻量版 5,752 个三角面，高精版 187,168 个。</p>
+<a class="gold" href="Silvermoon/白龙弦月-交互预览.html" target="_blank" rel="noopener">旋转查看 3D 模型　↗</a> <a href="Silvermoon/read.html">制作说明</a></div></div>
+<div class="concepts">
+<a href="Concepts/A-白龙弦月.png" target="_blank" rel="noopener"><img loading="lazy" src="Concepts/A-白龙弦月.png" alt="白龙弦月"><span>A　白龙弦月　 /　 采用</span></a>
+<a href="Concepts/B-逆鳞龙翼.png" target="_blank" rel="noopener"><img loading="lazy" src="Concepts/B-逆鳞龙翼.png" alt="逆鳞龙翼"><span>B　逆鳞龙翼</span></a>
+<a href="Concepts/C-碎月龙心.png" target="_blank" rel="noopener"><img loading="lazy" src="Concepts/C-碎月龙心.png" alt="碎月龙心"><span>C　碎月龙心</span></a>
+</div></section>
+<section id="battle" class="paper"><div class="chapter wrap">
+<div class="sectionhead"><span>02</span><div><small>FIELD NOTES　 /　 DUAL AWAKENING</small><h2>战斗手记</h2></div></div>
+<div class="battle"><div>
+<p class="eyeline">白龙弦月 · 持握与觉醒</p><div class="controls" id="stances" aria-label="选择觉醒形态"></div>
+<h3 id="form"></h3><p id="trait"></p>
+<label><input type="checkbox" id="relic"> 装备对应红色遗物</label>
+<div class="stats"><span id="duration"></span><span id="special"></span></div>
+<p id="relicNote"></p></div>
+<div class="exercise"><div class="eyeline">纸上演练　 /　 按次计数</div><p id="actionNote"></p>
+<div class="counter" id="orbs"></div><div aria-live="polite" id="result"></div>
+<div class="actions"><button id="hit" class="gold"></button><button id="finisher"></button><button id="reset">重置</button></div>
+</div></div>
+<p class="minor">按 V1.0 随附图鉴整理。演练只说明触发顺序，省略计时、伤害和敌人状态。<a href="Skills/read.html">逆鳞、翔袭与四件遗物的完整笔记 →</a></p>
+</div></section>
+<section id="bell" class="chapter wrap">
+<div class="sectionhead"><span>03</span><div><small>THE SILENT BELL　 /　 ILLUSTRATED STORY</small><h2>失声的钟</h2></div></div>
+<div class="book"><img loading="lazy" id="scene" src="Story/folio/stroke-1.png" alt="第一章 雪径">
+<div><div class="pagebar"><span class="eyeline" id="folio"></span><button id="lang" lang="en">English</button></div>
+<h3 id="ch"></h3><p id="text"></p><blockquote id="voice"></blockquote>
+<div id="chapters" class="controls" aria-label="选择章节"></div></div></div>
+</section>
+<section id="making" class="chapter wrap"><div class="sectionhead"><span>04</span><div><small>WORKSHOP　 /　 SOURCE FILES</small><h2>制作笔记</h2></div></div>
+<div class="resources"><article><h3>建模与材质</h3><p>在 Blender 中把 <code>moon_charge</code> 从 0 调到 3，看看月弧如何分段发光。也可直接导入内嵌贴图的 GLB。</p>
+<a href="Silvermoon/白龙弦月.blend" download>高精工程</a>　<a href="Silvermoon/白龙弦月-轻量.blend" download>轻量工程</a>　<a href="Silvermoon/制作源文件/looms.py">雕刻算法</a></article>
+<article><h3>离线工具</h3><p>从一份衣装表生成 24 种选择，阅读启动前的检查与退出登记逻辑。参考源码与游戏资源分开存放。</p>
+<a href="Tools/read.html">源码导读</a>　<a href="Tools/inspect_share.py">完整性检查</a></article>
+<article><h3>图文与许可</h3><p>图鉴可脱离游戏使用。展开故事和设计资料，按文件类别查看署名与使用范围。</p>
+<a href="Story/read.html">双语脚本</a>　<a href="Notices/read.html">许可说明</a></article></div>
+</section></main>
+<footer><div class="wrap"><span>角色设计 <a href="https://space.bilibili.com/4168597">ZipZipPipe</a>　·　建模与 Mod 制作 TZK111Z　·　<a href="Notices/read.html">许可</a></span><a href="#atelier">返回衣装 ↑</a></div></footer>
+<noscript>若浏览器未开启脚本，请从 README.md 打开文档、静帧和模型。</noscript><script src="Studio/data.js"></script><script src="Studio/guide.js"></script></body></html>

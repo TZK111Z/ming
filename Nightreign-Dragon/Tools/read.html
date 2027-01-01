@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>从衣装表到离线检查</title><style>*{box-sizing:border-box}body{background:#101623;color:#dfe3eb;max-width:980px;padding:24px 5% 80px;margin:auto;font:16px/1.9 "Microsoft YaHei",sans-serif;overflow-wrap:anywhere}h1,h2,h3{font-family:"SimSun",serif;font-weight:500;color:#f5f1ec;line-height:1.4}h1{font-size:clamp(30px,4vw,50px);padding:22px 0;border-block:1px solid #ffffff29}h2{margin-top:44px}a{color:#ebcf9c;text-underline-offset:5px}blockquote{padding:0 20px;border-left:2px solid #dfc69f;color:#e9ce9d;margin-left:0}img{display:block;max-width:100%;max-height:75vh;margin:20px auto}table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #ffffff25}th{color:#e5c693;background:#1f283a}code{color:#d2c6ed}pre{overflow:auto;padding:14px;background:#192336}nav{display:flex;justify-content:space-between;font-size:14px;gap:18px}small{color:#bbbfd1;letter-spacing:2px} @media(max-width:640px){table{display:block;overflow:auto}td,th{font-size:14px;padding:7px;min-width:85px}body{font-size:15px}}</style></head><body><nav><a href="../index.html">← 返回图鉴</a><small>啥子龙　 /　 TZK111Z</small></nav><main><h1>从衣装表到离线检查</h1>
+<h2>可独立运行的部分</h2>
+<p>在分享版根目录用 Python 3.10 或更新版本运行以下命令。只依赖标准库，不读取个人目录、存档或游戏。校验表记录分发时的文件内容，后续自行改动会被报告为差异。</p>
+<pre><code class="language-text">python Tools/inspect_share.py
+</code></pre>
+<p>检查器会核对清单中每个文件的 SHA-256、六套衣装的四个视角、四章中英文本和四档静态 GLB。它只报告一致性，不能证明下载来源。浏览器界面可直接打开 <a href="../index.html">index.html</a>。衣装、文字与短篇的离线数据由 <a href="../Studio/data.js">data.js</a> 提供，<a href="../Studio/guide.js">guide.js</a> 控制显示和战斗演练。</p>
+<h2>把衣装和游戏状态拆开</h2>
+<p><a href="../Gallery/outfits.json">衣装数据</a> 只保留标识、名称、颜色、纹样和一句角色旁白。网页从 <code>id</code> 与视角拼出图片名。例如，月蚀的背面对应 <a href="../Gallery/eclipse-back.png">eclipse-back.png</a>。选择新的颜色时，可以保留当前视角来对比裙摆、袖口和尾部。换装页与游戏进度互不相连。</p>
+<p>游戏启动器另有三个选择维度。六套衣装、两种模式、短篇开或关，组合成 24 种配置。选择界面只负责确定这三个值，运行前再检查每套资源挂载是否完整、是否重复。24 个配置共用一套素材目录，不必复制 24 次模型。</p>
+<h2>参考源码的阅读顺序</h2>
+<p><code>Reference</code> 是配套实现摘录。保留真实调用关系以供阅读。它们依赖未收录的配置表、游戏文件和本地状态，不能直接在分享目录运行。尤其不要把这些源文件复制进正在使用的游戏或存档目录。</p>
+<table>
+<thead>
+<tr>
+<th>文件</th>
+<th>从哪里读</th>
+<th>关注点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="Reference/room12.xaml">room12.xaml</a> 与 <a href="Reference/Wardrobe.ps1">Wardrobe.ps1</a></td>
+<td><code>Get-DragonChoice</code></td>
+<td>将衣装、模式和短篇选项映射到唯一配置。图鉴浏览状态和最终确认状态分开</td>
+</tr>
+<tr>
+<td><a href="Reference/Guard.ps1">Guard.ps1</a></td>
+<td><code>Test-DragonKit</code></td>
+<td>检查可用文件集合、哈希与路径。确认换装后再次检查，防止界面停留期间版本变化</td>
+</tr>
+<tr>
+<td><a href="Reference/Check-R12O5.ps1">Check-R12O5.ps1</a></td>
+<td><code>$seen</code> 与 <code>$used</code></td>
+<td>前者检查 24 种选择的唯一性，后者检查单次加载的同名资源冲突</td>
+</tr>
+<tr>
+<td><a href="Reference/Session.ps1">Session.ps1</a></td>
+<td><code>Confirm-DragonSession</code></td>
+<td>区分首次运行、可继续、上次中断与异常进度，保留异常现场</td>
+</tr>
+<tr>
+<td><a href="Reference/Call.cs">Call.cs</a></td>
+<td><code>Listen</code> 与 <code>Ear</code></td>
+<td>比较参考音频和反例的相关程度，减少误播。只收录代码，未附带任何声音指纹、语音或运行程序</td>
+</tr>
+</tbody></table>
+<h3>为什么要区分检查与实测</h3>
+<ul>
+<li>配置正确，仍可能出现不同游戏版本、过场、战绩归属或重启后进度不兼容的情况。</li>
+<li>程序识别到一次声音事件，表示满足触发条件。扬声器实际是否发声仍与系统输出设备和音量有关。参考代码针对游戏进程音频，不使用麦克风。</li>
+<li>进度登记只要发现状态不一致就停止。恢复工作要优先保留备份和诊断信息，不能通过跳过校验或覆盖原档来处理。</li>
+</ul>
+<p><a href="../read.html">回到项目</a> · <a href="../Notices/read.html">组件与许可</a></p>
+</main></body></html>

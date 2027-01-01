@@ -1,0 +1,68 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>白龙弦月 · Silvermoon A01</title><style>*{box-sizing:border-box}body{background:#101623;color:#dfe3eb;max-width:980px;padding:24px 5% 80px;margin:auto;font:16px/1.9 "Microsoft YaHei",sans-serif;overflow-wrap:anywhere}h1,h2,h3{font-family:"SimSun",serif;font-weight:500;color:#f5f1ec;line-height:1.4}h1{font-size:clamp(30px,4vw,50px);padding:22px 0;border-block:1px solid #ffffff29}h2{margin-top:44px}a{color:#ebcf9c;text-underline-offset:5px}blockquote{padding:0 20px;border-left:2px solid #dfc69f;color:#e9ce9d;margin-left:0}img{display:block;max-width:100%;max-height:75vh;margin:20px auto}table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #ffffff25}th{color:#e5c693;background:#1f283a}code{color:#d2c6ed}pre{overflow:auto;padding:14px;background:#192336}nav{display:flex;justify-content:space-between;font-size:14px;gap:18px}small{color:#bbbfd1;letter-spacing:2px} @media(max-width:640px){table{display:block;overflow:auto}td,th{font-size:14px;padding:7px;min-width:85px}body{font-size:15px}}</style></head><body><nav><a href="../index.html">← 返回图鉴</a><small>啥子龙　 /　 TZK111Z</small></nav><main><h1>白龙弦月 · Silvermoon A01</h1>
+<p><img src="%E9%A2%84%E8%A7%88/02-%E6%9C%88%E5%BC%A7.png" alt="白色骨环和紫晶"></p>
+<p>从 <a href="../Concepts/A-%E7%99%BD%E9%BE%99%E5%BC%A6%E6%9C%88.png">A 款概念稿</a> 发展出的独立静态巨镰。高约 2.37 米，宽约 1.35 米。默认握点一致，便于在多个细节级别之间比较轮廓。此处保留独立美术版本，不包含游戏角色骨骼、武器参数或动作。</p>
+<p><a href="%E7%99%BD%E9%BE%99%E5%BC%A6%E6%9C%88-%E4%BA%A4%E4%BA%92%E9%A2%84%E8%A7%88.html">离线交互预览</a> · <a href="%E9%A2%84%E8%A7%88/01-%E5%85%A8%E8%B2%8C.png">全貌</a> · <a href="%E9%A2%84%E8%A7%88/03-%E9%BE%99%E5%BF%83%E4%B8%8E%E7%99%BD%E7%8E%AB%E7%91%B0.png">龙心与白玫瑰</a> · <a href="%E9%A2%84%E8%A7%88/05-%E8%83%8C%E9%9D%A2.png">背面</a> · <a href="%E9%A2%84%E8%A7%88/06-%E5%B0%BE%E6%99%B6.png">尾晶</a> · <a href="%E9%A2%84%E8%A7%88/09-%E7%99%BD%E9%BE%99%E5%BC%A6%E6%9C%88-%E7%8E%AF%E7%BB%95.mp4">环绕视频</a></p>
+<h2>选一个模型</h2>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th align="right">三角面</th>
+<th align="right">网格</th>
+<th align="right">内嵌图像</th>
+<th>适用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="GLB/Silvermoon-00-Master.glb">Master</a></td>
+<td align="right">187,168</td>
+<td align="right">40</td>
+<td align="right">8</td>
+<td>近景，查看立体鳞片、白角与花冠</td>
+</tr>
+<tr>
+<td><a href="GLB/Silvermoon-01-Detail.glb">Detail</a></td>
+<td align="right">36,430</td>
+<td align="right">36</td>
+<td align="right">8</td>
+<td>保留立体装饰的展示视角</td>
+</tr>
+<tr>
+<td><a href="GLB/Silvermoon-02-Standard.glb">Standard</a></td>
+<td align="right">12,424</td>
+<td align="right">33</td>
+<td align="right">11</td>
+<td>观察法线贴图对鳞片的替代</td>
+</tr>
+<tr>
+<td><a href="GLB/Silvermoon-03-Lite.glb">Lite</a></td>
+<td align="right">5,752</td>
+<td align="right">26</td>
+<td align="right">11</td>
+<td>快速看比例与握持轮廓</td>
+</tr>
+</tbody></table>
+<p>四份 GLB 都可单独导入。GLB 是常态快照，编辑分层发光请用 <a href="%E7%99%BD%E9%BE%99%E5%BC%A6%E6%9C%88.blend">高精 Blender 场景</a> 或 <a href="%E7%99%BD%E9%BE%99%E5%BC%A6%E6%9C%88-%E8%BD%BB%E9%87%8F.blend">轻量场景</a>。独立贴图存放在 <a href="%E8%B4%B4%E5%9B%BE/">贴图目录</a>。</p>
+<h2>一次材质实验</h2>
+<ol>
+<li>在 Blender 5.3 中找到根物体 <code>白龙弦月  |  Grip pivot</code>，展开物体自定义属性。</li>
+<li>切换至材质预览或渲染模式。把 <code>moon_charge</code> 从 0 逐级调到 3。</li>
+<li>观察从龙心到刀尖依次点亮的 03、02、01 三段月弧。发光强度从 0.28 变为 3.03。静帧对照见 <a href="%E9%A2%84%E8%A7%88/%E9%80%86%E9%B3%9E/Layer-0.png">0</a> · <a href="%E9%A2%84%E8%A7%88/%E9%80%86%E9%B3%9E/Layer-1.png">1</a> · <a href="%E9%A2%84%E8%A7%88/%E9%80%86%E9%B3%9E/Layer-2.png">2</a> · <a href="%E9%A2%84%E8%A7%88/%E9%80%86%E9%B3%9E/Layer-3.png">3</a>。</li>
+<li>切换到轻量场景对照同一机位。纹理使用 <code>RibbonUV</code>，重复装饰可能共享 UV 空间。若要烘焙整件武器，先在副本中整理图集。</li>
+</ol>
+<h2>从脚本重建</h2>
+<p>请在 <strong>Silvermoon 的独立副本</strong> 内执行。生成脚本会覆盖同名成品，渲染还会生成工作帧。保留 UTF-8 中文路径。示例假定 Blender 5.3 已在命令搜索路径中。</p>
+<pre><code class="language-text">blender --background --factory-startup --python-exit-code 1 --python 制作源文件/release.py
+blender --background --factory-startup --python-exit-code 1 --python 制作源文件/check_packed.py
+blender --background --factory-startup --python-exit-code 1 --python 制作源文件/verify.py
+blender --background --factory-startup --python-exit-code 1 --python 制作源文件/gallery.py -- stills
+python 制作源文件/make_viewer.py
+</code></pre>
+<ul>
+<li><a href="%E5%88%B6%E4%BD%9C%E6%BA%90%E6%96%87%E4%BB%B6/looms.py">looms.py</a> 定义截面与管线网格，<a href="%E5%88%B6%E4%BD%9C%E6%BA%90%E6%96%87%E4%BB%B6/crescent.py">crescent.py</a> 塑造月弧，<a href="%E5%88%B6%E4%BD%9C%E6%BA%90%E6%96%87%E4%BB%B6/ornament.py">ornament.py</a> 组织装饰，<a href="%E5%88%B6%E4%BD%9C%E6%BA%90%E6%96%87%E4%BB%B6/compact.py">compact.py</a> 减少细分。</li>
+<li>要生成 8 秒无声环绕视频，安装 FFmpeg 后，将静帧命令末尾的 <code>stills</code> 换成 <code>movie</code>。离线网页由 Python 标准库打包，浏览器测试另需 Playwright 和 Chrome。</li>
+<li><a href="%E6%A0%A1%E9%AA%8C/Reopen.json">重新载入报告</a> 与 <a href="%E6%A0%A1%E9%AA%8C/Packed.json">贴图检查</a> 对应本包两份 Blender 场景。重新生成后请另做校验并检查本机路径元数据。</li>
+<li><a href="%E7%99%BD%E9%BE%99%E5%BC%A6%E6%9C%88-%E4%BA%A4%E4%BA%92%E9%A2%84%E8%A7%88.html">预览页面</a> 中左键拖动旋转，右键平移，滚轮缩放，双击复位。可切换高精与轻量，或查看三角网格。</li>
+</ul>
+<p><a href="../read.html">返回项目</a></p>
+</main></body></html>

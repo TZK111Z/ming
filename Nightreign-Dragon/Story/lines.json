@@ -1,0 +1,38 @@
+{
+  "en": [
+    "I used to cover my ears when he rang that bell.",
+    "The last time I saw him, he put his lamp in my hands.",
+    "At the third stroke, the whole pass lit up. He never came back.",
+    "There. Did you hear it? This time, I'll go and fetch him."
+  ],
+  "zh": [
+    "从前，他一敲那口钟，我就捂住耳朵。",
+    "最后一次见他，他把灯塞进了我手里。",
+    "第三声响起，整个山口都亮了。他没回来。",
+    "听，听见了吗？这次，换我去接他。"
+  ],
+  "timetext": [
+    [
+      0.5,
+      5.4
+    ],
+    [
+      7,
+      12.6
+    ],
+    [
+      14,
+      20.4
+    ],
+    [
+      22,
+      28.9
+    ]
+  ],
+  "acting": [
+    "轻轻笑起来，像是想起了当年的雪。",
+    "声音放轻，最后几个字说给自己听。",
+    "先深吸一口气。说到山口亮起后停一拍。",
+    "先侧耳听。最后一句带一点笑意，语气坚定。"
+  ]
+}

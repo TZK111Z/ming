@@ -1,0 +1,426 @@
+{
+  "vertices": 18863,
+  "faces": 19598,
+  "triangles": 36430,
+  "components": 332,
+  "non_manifold": 0,
+  "degenerate": 0,
+  "modified": 0,
+  "min_m": [
+    -1.1369099206155715,
+    -0.04810046481971585,
+    -0.6503148
+  ],
+  "max_m": [
+    0.21095749595898727,
+    0.04810046481971585,
+    1.7197576559343668
+  ],
+  "span_m": [
+    1.3478674165745588,
+    0.0962009296394317,
+    2.3700724559343667
+  ],
+  "groups": {
+    "01 | Moonlight 01": {
+      "vertices": 92,
+      "faces": 180,
+      "triangles": 180,
+      "components": 1,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "01 | Moonlight 02": {
+      "vertices": 92,
+      "faces": 180,
+      "triangles": 180,
+      "components": 1,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "01 | Moonlight 03": {
+      "vertices": 92,
+      "faces": 180,
+      "triangles": 180,
+      "components": 1,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "01 | Luminous rim": {
+      "vertices": 122,
+      "faces": 125,
+      "triangles": 240,
+      "components": 1,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "02 | Carved pearl": {
+      "vertices": 622,
+      "faces": 630,
+      "triangles": 1240,
+      "components": 1,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "02 | Spiral horn": {
+      "vertices": 1247,
+      "faces": 1260,
+      "triangles": 2490,
+      "components": 1,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "02 | Silver marginalia": {
+      "vertices": 334,
+      "faces": 340,
+      "triangles": 660,
+      "components": 2,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "02 | Inner spur": {
+      "vertices": 90,
+      "faces": 96,
+      "triangles": 176,
+      "components": 1,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "03 | Lower scroll": {
+      "vertices": 186,
+      "faces": 192,
+      "triangles": 368,
+      "components": 1,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "03 | Inner scroll": {
+      "vertices": 146,
+      "faces": 152,
+      "triangles": 288,
+      "components": 1,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "03 | Northern tine": {
+      "vertices": 737,
+      "faces": 750,
+      "triangles": 1470,
+      "components": 1,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "03 | Eastern tine": {
+      "vertices": 587,
+      "faces": 600,
+      "triangles": 1170,
+      "components": 1,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "03 | Bud horns": {
+      "vertices": 272,
+      "faces": 288,
+      "triangles": 528,
+      "components": 4,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "03 | Cradle": {
+      "vertices": 50,
+      "faces": 54,
+      "triangles": 96,
+      "components": 1,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "04 | Dragon heart": {
+      "vertices": 240,
+      "faces": 308,
+      "triangles": 468,
+      "components": 3,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "04 | Heart prongs": {
+      "vertices": 88,
+      "faces": 96,
+      "triangles": 168,
+      "components": 2,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "05 | Inlaid mantle": {
+      "vertices": 292,
+      "faces": 304,
+      "triangles": 576,
+      "components": 2,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "05 | Plum scales": {
+      "vertices": 992,
+      "faces": 992,
+      "triangles": 1736,
+      "components": 62,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "05 | Mantle setting": {
+      "vertices": 308,
+      "faces": 320,
+      "triangles": 600,
+      "components": 4,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "06 | Frost scrolls": {
+      "vertices": 926,
+      "faces": 950,
+      "triangles": 1820,
+      "components": 8,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "03 | Throat inlay": {
+      "vertices": 432,
+      "faces": 450,
+      "triangles": 840,
+      "components": 6,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "03 | Vine": {
+      "vertices": 452,
+      "faces": 470,
+      "triangles": 880,
+      "components": 6,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "06 | Rose sepals": {
+      "vertices": 96,
+      "faces": 96,
+      "triangles": 168,
+      "components": 6,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "06 | Rose heart": {
+      "vertices": 232,
+      "faces": 259,
+      "triangles": 444,
+      "components": 5,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "06 | Porcelain rose": {
+      "vertices": 1760,
+      "faces": 1672,
+      "triangles": 3344,
+      "components": 44,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "07 | Core": {
+      "vertices": 268,
+      "faces": 280,
+      "triangles": 532,
+      "components": 1,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "07 | Scale courses": {
+      "vertices": 1920,
+      "faces": 1920,
+      "triangles": 3360,
+      "components": 120,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "07 | Silver thread": {
+      "vertices": 800,
+      "faces": 800,
+      "triangles": 1600,
+      "components": 8,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "07 | Ivory lacings": {
+      "vertices": 1644,
+      "faces": 1680,
+      "triangles": 3276,
+      "components": 3,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "07 | Spiral relief": {
+      "vertices": 1890,
+      "faces": 1932,
+      "triangles": 3732,
+      "components": 12,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "08 | Crown": {
+      "vertices": 402,
+      "faces": 420,
+      "triangles": 800,
+      "components": 1,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "08 | Crown bands": {
+      "vertices": 330,
+      "faces": 400,
+      "triangles": 640,
+      "components": 5,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "08 | Fluted crown": {
+      "vertices": 408,
+      "faces": 432,
+      "triangles": 792,
+      "components": 6,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "09 | Petal finial": {
+      "vertices": 432,
+      "faces": 460,
+      "triangles": 844,
+      "components": 5,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "09 | Tail crystal": {
+      "vertices": 34,
+      "faces": 64,
+      "triangles": 64,
+      "components": 1,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    },
+    "09 | Gem bezel": {
+      "vertices": 248,
+      "faces": 266,
+      "triangles": 480,
+      "components": 4,
+      "non_manifold": 0,
+      "degenerate": 0,
+      "modified": false
+    }
+  },
+  "lod": 1,
+  "mesh_objects": 36,
+  "textures": {
+    "Amethyst-Crown.png": {
+      "size": [
+        768,
+        640
+      ],
+      "sha256": "3ed16d63cabfb099ec33a03c2549e57fc38bc00aef391c9c7652f43545c725ab",
+      "colorspace": "sRGB"
+    },
+    "Amethyst-Finial.png": {
+      "size": [
+        384,
+        384
+      ],
+      "sha256": "eae89fa956993cc273f8eef4cd95dc296f171c53c4e21214833f0b7188e124c3",
+      "colorspace": "sRGB"
+    },
+    "Moon-1-RT.png": {
+      "size": [
+        224,
+        768
+      ],
+      "sha256": "d8e620cbee43137b3dd109b62acd95ae214f0b971f0160ed5817fb2aea2cbc28",
+      "colorspace": "sRGB"
+    },
+    "Moon-2-RT.png": {
+      "size": [
+        224,
+        768
+      ],
+      "sha256": "167c35ad1896c573cd5b6feb0f3918c0b6f645a83b9904eedac0b1d3aee7921a",
+      "colorspace": "sRGB"
+    },
+    "Moon-3-RT.png": {
+      "size": [
+        224,
+        768
+      ],
+      "sha256": "47ee81d41e5d30a009630e053a909231a72ac9b8f50bb6f292fa001ed9c1e679",
+      "colorspace": "sRGB"
+    },
+    "Nacre-Eastern.png": {
+      "size": [
+        384,
+        768
+      ],
+      "sha256": "7aac49909471086754003a7c215a692f424272e55af3ccc69616d007f5915a2f",
+      "colorspace": "sRGB"
+    },
+    "Nacre-Northern.png": {
+      "size": [
+        384,
+        768
+      ],
+      "sha256": "54335bcca695088ae73dddb07e3d3c80a0790f0a86365f3465fbb89bc60a6101",
+      "colorspace": "sRGB"
+    },
+    "Nacre-Spiral.png": {
+      "size": [
+        384,
+        1536
+      ],
+      "sha256": "7bae590c7e806a80ac906e5db86320593f2154c3e20918b2d2d2d96a9ca33592",
+      "colorspace": "sRGB"
+    }
+  },
+  "shell_audit": {
+    "lod": 1,
+    "shells": 332,
+    "connected": 332,
+    "islands": [],
+    "self_intersections": {}
+  },
+  "glb_sha256": "9cbeca8a0c8edd6196f69ff6d96e027ec18965655a46b452d61e37d5575533b1"
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.blend[0-9]*
+Silvermoon/工作预览/
+*.zip
+*.exe
+*.dll
+*.dcx
+*.sl2
+*.bak
+*.state
+*.log
+*.me3
+regulation.bin

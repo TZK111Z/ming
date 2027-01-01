@@ -1,0 +1,124 @@
+{
+  "blender": "5.3.1",
+  "blends": {
+    "白龙弦月.blend": {
+      "objects": 40,
+      "triangles": 187168,
+      "smallest_triangle_m2": 3.244074179334201e-10,
+      "span_error_m": 4.797848696114215e-08,
+      "valid_uv": true,
+      "packed_images": 8,
+      "charge_states_0_to_3": [
+        [
+          0.28,
+          0.28,
+          0.28
+        ],
+        [
+          3.03,
+          0.28,
+          0.28
+        ],
+        [
+          3.03,
+          3.03,
+          0.28
+        ],
+        [
+          3.03,
+          3.03,
+          3.03
+        ]
+      ]
+    },
+    "白龙弦月-轻量.blend": {
+      "objects": 26,
+      "triangles": 5752,
+      "smallest_triangle_m2": 7.562102535143896e-09,
+      "span_error_m": 3.7035162936405186e-08,
+      "valid_uv": true,
+      "packed_images": 11,
+      "charge_states_0_to_3": [
+        [
+          0.28,
+          0.28,
+          0.28
+        ],
+        [
+          3.03,
+          0.28,
+          0.28
+        ],
+        [
+          3.03,
+          3.03,
+          0.28
+        ],
+        [
+          3.03,
+          3.03,
+          3.03
+        ]
+      ]
+    }
+  },
+  "glbs": {
+    "Silvermoon-00-Master.glb": {
+      "objects": 40,
+      "triangles": 187168,
+      "smallest_triangle_m2": 3.244074179334201e-10,
+      "span_error_m": 4.797848696114215e-08,
+      "valid_uv": true,
+      "embedded_textures": 8,
+      "primitive_count": 63,
+      "tangent_primitive_count": 63,
+      "invalid_normals": 0,
+      "materials": 23,
+      "file_bytes": 9260180,
+      "external_files": 0
+    },
+    "Silvermoon-03-Lite.glb": {
+      "objects": 26,
+      "triangles": 5752,
+      "smallest_triangle_m2": 7.562102535143896e-09,
+      "span_error_m": 3.7035162936405186e-08,
+      "valid_uv": true,
+      "embedded_textures": 11,
+      "primitive_count": 30,
+      "tangent_primitive_count": 30,
+      "invalid_normals": 0,
+      "materials": 17,
+      "file_bytes": 2316920,
+      "external_files": 0
+    },
+    "Silvermoon-01-Detail.glb": {
+      "objects": 36,
+      "triangles": 36430,
+      "smallest_triangle_m2": 3.947641778514256e-10,
+      "span_error_m": 4.24842028223793e-08,
+      "valid_uv": true,
+      "embedded_textures": 8,
+      "primitive_count": 54,
+      "tangent_primitive_count": 54,
+      "invalid_normals": 0,
+      "materials": 21,
+      "file_bytes": 3084692,
+      "external_files": 0
+    },
+    "Silvermoon-02-Standard.glb": {
+      "objects": 33,
+      "triangles": 12424,
+      "smallest_triangle_m2": 8.301559599469521e-10,
+      "span_error_m": 3.7035162936405186e-08,
+      "valid_uv": true,
+      "embedded_textures": 11,
+      "primitive_count": 42,
+      "tangent_primitive_count": 42,
+      "invalid_normals": 0,
+      "materials": 18,
+      "file_bytes": 2621620,
+      "external_files": 0
+    }
+  },
+  "all_passed": true
+}
